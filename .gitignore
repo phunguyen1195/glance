@@ -1,0 +1,10 @@
+# Real Supabase values and personal signing settings. Never commit these.
+Shared/SupabaseSecrets.swift
+Config/Local.xcconfig
+
+.env*
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate

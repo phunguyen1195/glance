@@ -1,0 +1,431 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00A4AFA8791F88DE393A3BBF /* GlanceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB6DF0181F719D11C367F2A7 /* GlanceApp.swift */; };
+		07801789433841EBDA029A62 /* ProbeMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 719921E7D7EE617CB1594A6C /* ProbeMessage.swift */; };
+		0EB56F324220E0A8933BACB9 /* MessageClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E95E1C360311E6FC6A4C8FE6 /* MessageClient.swift */; };
+		13D2BDD625363ED694757102 /* SupabaseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = DED1A242A88A7D5E1AE53FA6 /* SupabaseConfig.swift */; };
+		1F7143C7ED586D5F4C81A4CE /* SupabaseSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9081FF6D53FBFD8D223F1F9 /* SupabaseSecrets.swift */; };
+		23AB3C60C59DEACB6DE51906 /* WidgetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E060592FD7698C620F6AEFE7 /* WidgetStore.swift */; };
+		3587855ABDE204EA214C9523 /* SupabaseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = DED1A242A88A7D5E1AE53FA6 /* SupabaseConfig.swift */; };
+		675199181573B17B5622A7F4 /* SupabaseSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9081FF6D53FBFD8D223F1F9 /* SupabaseSecrets.swift */; };
+		992F493B64B92BF1F8BB7F22 /* ProbeMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 719921E7D7EE617CB1594A6C /* ProbeMessage.swift */; };
+		99A4695023034A2E290C984B /* GlanceProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38105F3EE6B6E4C6903C5848 /* GlanceProvider.swift */; };
+		A5FB86A738C40B067D24294E /* MessageClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E95E1C360311E6FC6A4C8FE6 /* MessageClient.swift */; };
+		BC846231645FA8749B1F1A4B /* GlanceWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 07F26DD504735CA3E7D59DEF /* GlanceWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BD7A273753CBB08004208E40 /* MessagesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03FA413B567F7CBCA672FCC6 /* MessagesView.swift */; };
+		F51B536C3CD53D24FA97B810 /* NextSenderIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E5D1B2256ED01B2B82A565C /* NextSenderIntent.swift */; };
+		F67E747B084AC90651D23916 /* GlanceWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EB21E2017D9B6B449BFF538 /* GlanceWidget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		431387EB7262E1CFC79B125E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC844ABCCFC0D132D087C1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EFE96747FBB902012D5E0E36;
+			remoteInfo = GlanceWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9BFCBE4D8572398346AAF6A2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BC846231645FA8749B1F1A4B /* GlanceWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03FA413B567F7CBCA672FCC6 /* MessagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesView.swift; sourceTree = "<group>"; };
+		07F26DD504735CA3E7D59DEF /* GlanceWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GlanceWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		38105F3EE6B6E4C6903C5848 /* GlanceProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlanceProvider.swift; sourceTree = "<group>"; };
+		3F07D13274695A87CD0B9151 /* SupabaseSecrets.swift.example */ = {isa = PBXFileReference; lastKnownFileType = text; path = SupabaseSecrets.swift.example; sourceTree = "<group>"; };
+		4E5D1B2256ED01B2B82A565C /* NextSenderIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextSenderIntent.swift; sourceTree = "<group>"; };
+		719921E7D7EE617CB1594A6C /* ProbeMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbeMessage.swift; sourceTree = "<group>"; };
+		78CBAB868CBF85EDD71196C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7EB21E2017D9B6B449BFF538 /* GlanceWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlanceWidget.swift; sourceTree = "<group>"; };
+		AB6DF0181F719D11C367F2A7 /* GlanceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlanceApp.swift; sourceTree = "<group>"; };
+		B9AFEF80B5293B3E11378063 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		CC36A0AE4FCFEF9C0A1C318E /* Glance.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Glance.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9081FF6D53FBFD8D223F1F9 /* SupabaseSecrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseSecrets.swift; sourceTree = "<group>"; };
+		DED1A242A88A7D5E1AE53FA6 /* SupabaseConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseConfig.swift; sourceTree = "<group>"; };
+		E060592FD7698C620F6AEFE7 /* WidgetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetStore.swift; sourceTree = "<group>"; };
+		E95E1C360311E6FC6A4C8FE6 /* MessageClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageClient.swift; sourceTree = "<group>"; };
+		FC817FA10BD80450355B0481 /* step1.sql */ = {isa = PBXFileReference; lastKnownFileType = text; path = step1.sql; sourceTree = "<group>"; };
+		C0F160000000000000000001 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		C0F160000000000000000002 /* Local.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text; path = Local.xcconfig.example; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4C90C949A7F4F32FFF5CCB99 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B4DC3F4470964BD6CCFAEE2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		107135D82C0898ACC5295C33 /* Glance */ = {
+			isa = PBXGroup;
+			children = (
+				AB6DF0181F719D11C367F2A7 /* GlanceApp.swift */,
+				03FA413B567F7CBCA672FCC6 /* MessagesView.swift */,
+			);
+			path = Glance;
+			sourceTree = "<group>";
+		};
+		3936A56E033FE156B0D38F79 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC36A0AE4FCFEF9C0A1C318E /* Glance.app */,
+				07F26DD504735CA3E7D59DEF /* GlanceWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AE9FA6D4A2DE36B4477D0381 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				D9081FF6D53FBFD8D223F1F9 /* SupabaseSecrets.swift */,
+				DED1A242A88A7D5E1AE53FA6 /* SupabaseConfig.swift */,
+				719921E7D7EE617CB1594A6C /* ProbeMessage.swift */,
+				E95E1C360311E6FC6A4C8FE6 /* MessageClient.swift */,
+				3F07D13274695A87CD0B9151 /* SupabaseSecrets.swift.example */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		C21A4E7B722054DB937FBAF8 /* GlanceWidget */ = {
+			isa = PBXGroup;
+			children = (
+				7EB21E2017D9B6B449BFF538 /* GlanceWidget.swift */,
+				38105F3EE6B6E4C6903C5848 /* GlanceProvider.swift */,
+				4E5D1B2256ED01B2B82A565C /* NextSenderIntent.swift */,
+				E060592FD7698C620F6AEFE7 /* WidgetStore.swift */,
+				78CBAB868CBF85EDD71196C6 /* Info.plist */,
+			);
+			path = GlanceWidget;
+			sourceTree = "<group>";
+		};
+		E0B4BF17B9E051A939A162BD /* supabase */ = {
+			isa = PBXGroup;
+			children = (
+				FC817FA10BD80450355B0481 /* step1.sql */,
+			);
+			path = supabase;
+			sourceTree = "<group>";
+		};
+		EE79BB3A790BB6C76F854E89 = {
+			isa = PBXGroup;
+			children = (
+				107135D82C0898ACC5295C33 /* Glance */,
+				C21A4E7B722054DB937FBAF8 /* GlanceWidget */,
+				AE9FA6D4A2DE36B4477D0381 /* Shared */,
+				C0F160000000000000000003 /* Config */,
+				E0B4BF17B9E051A939A162BD /* supabase */,
+				B9AFEF80B5293B3E11378063 /* README.md */,
+				3936A56E033FE156B0D38F79 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C0F160000000000000000003 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				C0F160000000000000000001 /* Base.xcconfig */,
+				C0F160000000000000000002 /* Local.xcconfig.example */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		299779D61F7384D22E5DC156 /* Glance */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4132F69B986A244D2B8DB735 /* Build configuration list for PBXNativeTarget "Glance" */;
+			buildPhases = (
+				0F1F7B6FEE9A73CB77331F06 /* Sources */,
+				8B4DC3F4470964BD6CCFAEE2 /* Frameworks */,
+				233540935F08000BB4D55A07 /* Resources */,
+				9BFCBE4D8572398346AAF6A2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2254342BECCEAFBD04538E0A /* PBXTargetDependency */,
+			);
+			name = Glance;
+			productName = Glance;
+			productReference = CC36A0AE4FCFEF9C0A1C318E /* Glance.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EFE96747FBB902012D5E0E36 /* GlanceWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E33AE1BA2735787498D2AD5 /* Build configuration list for PBXNativeTarget "GlanceWidget" */;
+			buildPhases = (
+				0ADE5EF7B291A96D29BADBA5 /* Sources */,
+				4C90C949A7F4F32FFF5CCB99 /* Frameworks */,
+				9C75891BEE5BFD5B39CD2A6F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GlanceWidget;
+			productName = GlanceWidget;
+			productReference = 07F26DD504735CA3E7D59DEF /* GlanceWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4DC844ABCCFC0D132D087C1C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = 2D6CADEF21B99EA5E890ABE8 /* Build configuration list for PBXProject "Glance" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EE79BB3A790BB6C76F854E89;
+			productRefGroup = 3936A56E033FE156B0D38F79 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				299779D61F7384D22E5DC156 /* Glance */,
+				EFE96747FBB902012D5E0E36 /* GlanceWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		233540935F08000BB4D55A07 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C75891BEE5BFD5B39CD2A6F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0ADE5EF7B291A96D29BADBA5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F67E747B084AC90651D23916 /* GlanceWidget.swift in Sources */,
+				99A4695023034A2E290C984B /* GlanceProvider.swift in Sources */,
+				F51B536C3CD53D24FA97B810 /* NextSenderIntent.swift in Sources */,
+				23AB3C60C59DEACB6DE51906 /* WidgetStore.swift in Sources */,
+				1F7143C7ED586D5F4C81A4CE /* SupabaseSecrets.swift in Sources */,
+				3587855ABDE204EA214C9523 /* SupabaseConfig.swift in Sources */,
+				07801789433841EBDA029A62 /* ProbeMessage.swift in Sources */,
+				0EB56F324220E0A8933BACB9 /* MessageClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0F1F7B6FEE9A73CB77331F06 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00A4AFA8791F88DE393A3BBF /* GlanceApp.swift in Sources */,
+				BD7A273753CBB08004208E40 /* MessagesView.swift in Sources */,
+				675199181573B17B5622A7F4 /* SupabaseSecrets.swift in Sources */,
+				13D2BDD625363ED694757102 /* SupabaseConfig.swift in Sources */,
+				992F493B64B92BF1F8BB7F22 /* ProbeMessage.swift in Sources */,
+				A5FB86A738C40B067D24294E /* MessageClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2254342BECCEAFBD04538E0A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EFE96747FBB902012D5E0E36 /* GlanceWidget */;
+			targetProxy = 431387EB7262E1CFC79B125E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		43ADF472203157914B4DFC0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C0F160000000000000000001 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4A700DBA2BEC4B0C8B3156CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		4C9CBAB6695DD934D8D48486 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = GlanceWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Glance;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		718206ED4EB1D6E8278C4BAE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		D78C681D02186E13F7864958 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = GlanceWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Glance;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		F7A05CCCA6FC7FCDE22B0386 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C0F160000000000000000001 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D6CADEF21B99EA5E890ABE8 /* Build configuration list for PBXProject "Glance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A05CCCA6FC7FCDE22B0386 /* Debug */,
+				43ADF472203157914B4DFC0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2E33AE1BA2735787498D2AD5 /* Build configuration list for PBXNativeTarget "GlanceWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C9CBAB6695DD934D8D48486 /* Debug */,
+				D78C681D02186E13F7864958 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4132F69B986A244D2B8DB735 /* Build configuration list for PBXNativeTarget "Glance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A700DBA2BEC4B0C8B3156CF /* Debug */,
+				718206ED4EB1D6E8278C4BAE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4DC844ABCCFC0D132D087C1C /* Project object */;
+}
